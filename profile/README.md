@@ -1,12 +1,8 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/osmiadb/osmia/main/docs/assets/logo-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/osmiadb/osmia/main/docs/assets/logo.svg">
-    <img alt="OsmiaDB" src="https://raw.githubusercontent.com/osmiadb/osmia/main/docs/assets/logo.svg" height="56">
-  </picture>
+  <a href="https://github.com/osmiadb/osmia">
+    <img alt="OsmiaDB — Database, job queue, and scheduler for multi-tenant apps." src="https://raw.githubusercontent.com/osmiadb/osmia/main/docs/assets/social-preview-opal-nocturne.png" width="760">
+  </a>
 </p>
-
-**Your database, job queue, and scheduler — built for multi-tenant apps.**
 
 Save data, publish events, and schedule future work in one atomic transaction, declared in a single SQL schema and shipped as a single zero-config Go binary.
 
